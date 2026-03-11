@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop – Produtos</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous"
+    >
+
+    <!-- Estilos customizados -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">PetShop</a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarPrincipal"
+                    aria-controls="navbarPrincipal"
+                    aria-expanded="false"
+                    aria-label="Alternar navegação"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarPrincipal">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="produtos.html">Produtos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="servicos.html">Serviços</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="cadastro.html">Cadastro</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contato.html">Contato</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-shrink-0 py-4">
+        <div class="container">
+            <header class="mb-4">
+                <h1 class="h2 mb-1">Nossos produtos</h1>
+                <p class="text-muted mb-0">
+                    Confira as principais categorias de produtos disponíveis em nossa loja.
+                </p>
+            </header>
+
+            <!-- Seção: Acessórios -->
+            <section id="acessorios" class="mb-5" aria-labelledby="titulo-acessorios">
+                <h2 id="titulo-acessorios" class="h4 mb-3">Acessórios</h2>
+                <p>Roupas, brinquedos, camas e outros itens de conforto para seu pet.</p>
+
+                <div class="row g-4">
+                    <article class="col-md-6">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/caminha-confort-plus.jpg" class="card-img-top" alt="Caminha Confort Plus para cães e gatos de médio porte">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Caminha Confort Plus</h3>
+                                <p class="card-text">
+                                    Caminha macia e resistente para cães e gatos de médio porte. Material antiderrapante e capa removível para lavagem.
+                                </p>
+                                <p class="fw-semibold mb-0">Valor: R$ 149,90</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-md-6">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/brinquedo-mordedor.jpg" class="card-img-top" alt="Brinquedo mordedor resistente para cães">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Brinquedo Mordedor</h3>
+                                <p class="card-text">
+                                    Brinquedo resistente para cães, ideal para mastigação e diversão. Produzido com material atóxico e durável.
+                                </p>
+                                <p class="fw-semibold mb-0">Valor: R$ 39,90</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Seção: Rações não perecíveis -->
+            <section id="racoes-nao-pereciveis" class="mb-5" aria-labelledby="titulo-racoes">
+                <h2 id="titulo-racoes" class="h4 mb-3">Rações não perecíveis</h2>
+                <p>Rações para cães e gatos com fórmulas balanceadas.</p>
+
+                <div class="row g-4">
+                    <article class="col-md-6">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/racao-premium-caes.jpg" class="card-img-top" alt="Saco de ração premium para cães adultos">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Ração Premium Cães Adultos</h3>
+                                <p class="card-text">
+                                    Ração super premium para cães adultos, fórmula balanceada com proteínas e nutrientes essenciais para a saúde do pet.
+                                </p>
+                                <p class="fw-semibold mb-0">Valor: R$ 189,90</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-md-6">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/racao-premium-gatos.jpg" class="card-img-top" alt="Saco de ração premium para gatos adultos">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Ração Premium Gatos</h3>
+                                <p class="card-text">
+                                    Ração super premium para gatos adultos, com taurina e ingredientes selecionados para nutrição completa.
+                                </p>
+                                <p class="fw-semibold mb-0">Valor: R$ 159,90</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Seção: Higiene e limpeza -->
+            <section id="higiene-e-limpeza" aria-labelledby="titulo-higiene">
+                <h2 id="titulo-higiene" class="h4 mb-3">Produtos de higiene e limpeza</h2>
+                <p>Tapete higiênico, fraldas e itens de higiene para seu pet.</p>
+
+                <div class="row g-4">
+                    <article class="col-md-6">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/tapete-higienico.jpg" class="card-img-top" alt="Pacote de tapete higiênico para pets">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Tapete Higiênico</h3>
+                                <p class="card-text">
+                                    Tapete absorvente para treino e uso em ambientes internos. Camada impermeável e alta absorção.
+                                </p>
+                                <p class="fw-semibold mb-0">Valor: R$ 79,90</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-md-6">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/shampoo-neutro-pet.jpg" class="card-img-top" alt="Frasco de shampoo neutro para cães e gatos">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Shampoo Neutro Pet</h3>
+                                <p class="card-text">
+                                    Shampoo neutro para cães e gatos, com pH balanceado. Limpa sem irritar a pele nem ressecar os pelos.
+                                </p>
+                                <p class="fw-semibold mb-0">Valor: R$ 34,90</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-light mt-auto py-4">
+        <div class="container text-center small">
+            <p class="mb-1"><strong>Autoria:</strong> Lucas Souza</p>
+            <p class="mb-2">
+                <strong>Contato:</strong>
+                <a class="link-light text-decoration-underline" href="contato.html">Fale conosco</a>
+            </p>
+            <p class="mb-2">
+                <span class="d-block d-md-inline">Navegação:</span>
+                <a class="link-light ms-md-2" href="index.html">Início</a> ·
+                <a class="link-light" href="produtos.html">Produtos</a> ·
+                <a class="link-light" href="servicos.html">Serviços</a> ·
+                <a class="link-light" href="cadastro.html">Cadastro</a> ·
+                <a class="link-light" href="contato.html">Contato</a>
+            </p>
+            <p class="mb-1">
+                Hora atual: <span id="horario-atual" aria-live="polite"></span>
+            </p>
+            <p class="mb-0">&copy; SpawN. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS (bundle com Popper) -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"
+    ></script>
+
+    <!-- Funcionalidades JavaScript customizadas -->
+    <script src="js/script.js"></script>
+</body>
+</html>
